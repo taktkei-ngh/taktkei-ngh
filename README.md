@@ -32,4 +32,4 @@ I believe good software should be:
 - **Maintainable:** Written with clean and organized code.
 - **Consistent:** Built with attention to detail and usability.
 
-I'm continuously improving my skills through hands-on projects.
+I'm continuously improving my skills through hands-on projects. HI
