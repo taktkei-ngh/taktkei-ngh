@@ -1,5 +1,160 @@
 {
   "schema": 1,
-  "source": "unfetched",
-  "note": "Placeholder. Run `npm run fetch` with GITHUB_TOKEN set (or let the workflow do it) to replace this file with real GitHub data. Until then the renderer uses clearly-labelled Sample data."
+  "source": "github-graphql",
+  "user": {
+    "login": "taktkei-ngh",
+    "followers": 0
+  },
+  "totals": {
+    "commits": 26,
+    "pullRequests": 2,
+    "issues": 1,
+    "stars": 3,
+    "repositories": 8,
+    "followers": 0
+  },
+  "languages": [
+    {
+      "name": "HTML",
+      "bytes": 13523539
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1557937
+    },
+    {
+      "name": "CSS",
+      "bytes": 184443
+    },
+    {
+      "name": "Python",
+      "bytes": 146429
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 70892
+    },
+    {
+      "name": "Shell",
+      "bytes": 10258
+    },
+    {
+      "name": "Batchfile",
+      "bytes": 177
+    }
+  ],
+  "calendar": {
+    "from": "2026-01-01",
+    "to": "2026-12-22",
+    "days": {
+      "2026-10-18": 11,
+      "2026-10-19": 4,
+      "2026-10-20": 1,
+      "2026-10-22": 1,
+      "2026-10-23": 3,
+      "2026-12-09": 3,
+      "2026-12-10": 3,
+      "2026-12-21": 10,
+      "2026-12-22": 2
+    }
+  },
+  "repositories": [
+    {
+      "name": "taktkei-ngh",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/taktkei-ngh",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-12-22T06:04:29Z",
+      "pinned": false
+    },
+    {
+      "name": "GEAR-RUNWAY",
+      "description": "by keii",
+      "url": "https://github.com/taktkei-ngh/GEAR-RUNWAY",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-12-19T10:50:01Z",
+      "pinned": false
+    },
+    {
+      "name": "..v2",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/..v2",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-12-10T13:47:00Z",
+      "pinned": false
+    },
+    {
+      "name": "travel-project",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/travel-project",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-10-25T08:01:54Z",
+      "pinned": false
+    },
+    {
+      "name": "por-kei",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/por-kei",
+      "language": "HTML",
+      "topics": [],
+      "stars": 1,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-10-23T15:10:21Z",
+      "pinned": false
+    },
+    {
+      "name": "taktkei.ngh-backend",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/taktkei.ngh-backend",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-10-23T14:45:04Z",
+      "pinned": false
+    },
+    {
+      "name": "Bye-Ariana",
+      "description": "by keii",
+      "url": "https://github.com/taktkei-ngh/Bye-Ariana",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-10-18T15:15:49Z",
+      "pinned": false
+    },
+    {
+      "name": "taktkei.ngh",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/taktkei.ngh",
+      "language": null,
+      "topics": [],
+      "stars": 1,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-10-18T15:14:34Z",
+      "pinned": false
+    }
+  ],
+  "fetchedAt": "2026-12-22T06:05:13.500Z"
 }

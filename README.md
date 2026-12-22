@@ -28,12 +28,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="GitHub statistics (sample data): 1,248 commits, 96 prs, 41 issues, 187 stars, 24 repos. Towers use a logarithmic scale." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="GitHub statistics: 26 commits, 2 prs, 1 issues, 3 stars, 8 repos. Towers use a logarithmic scale." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" alt="Language breakdown (sample data), each square is 1% of code by bytes: TypeScript 37%, JavaScript 27%, HTML 13%, CSS 11%, GLSL 6%, Python 3%, Shell 2%, Other 1%." width="49%">
+    <img src="profile/cards/languages-light.svg" alt="Language breakdown, each square is 1% of code by bytes: HTML 87%, JavaScript 10%, CSS 1%, PLpgSQL 1%, Python 1%." width="49%">
   </picture>
 </div>
 
@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year (sample data): 1,151 contributions, current streak 3 days (2026-12-19 to 2026-12-21), longest streak 17 days (2026-03-02 to 2026-03-18)." width="100%">
+    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 38 contributions, current streak 2 days (2026-12-21 to 2026-12-22), longest streak 3 days (2026-10-18 to 2026-10-20)." width="100%">
   </picture>
 </div>
 
@@ -49,33 +49,33 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
-    <img src="profile/cards/projects-heading-light.svg" alt="Projects section heading. Featured: your-project-one, your-project-two, your-project-three, your-project-four. Some projects are sample data." width="100%">
+    <img src="profile/cards/projects-heading-light.svg" alt="Projects section heading. Featured: por-kei, Bye-Ariana, taktkei.ngh, GEAR-RUNWAY." width="100%">
   </picture>
 </div>
 
 <div align="center">
-  <a href="https://github.com/taktkei-ngh?tab=repositories"><picture>
+  <a href="https://github.com/taktkei-ngh/por-kei"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-    <img src="profile/cards/project-1-light.svg" alt="Project 1: your-project-one (sample data) - Replace with a short description of a real repository. Main language: TypeScript. Tags: web, interactive." width="49%">
+    <img src="profile/cards/project-1-light.svg" alt="Project 1: por-kei - No description provided. Main language: HTML. Tags: html." width="49%">
   </picture></a>
-  <a href="https://github.com/taktkei-ngh?tab=repositories"><picture>
+  <a href="https://github.com/taktkei-ngh/Bye-Ariana"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-    <img src="profile/cards/project-2-light.svg" alt="Project 2: your-project-two (sample data) - Replace with a short description of a real repository. Main language: JavaScript. Tags: creative, animation." width="49%">
+    <img src="profile/cards/project-2-light.svg" alt="Project 2: Bye-Ariana - by keii Main language: Python. Tags: python." width="49%">
   </picture></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/taktkei-ngh?tab=repositories"><picture>
+  <a href="https://github.com/taktkei-ngh/taktkei.ngh"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-    <img src="profile/cards/project-3-light.svg" alt="Project 3: your-project-three (sample data) - Replace with a short description of a real repository. Main language: HTML. Tags: frontend, design." width="49%">
+    <img src="profile/cards/project-3-light.svg" alt="Project 3: taktkei.ngh - No description provided." width="49%">
   </picture></a>
-  <a href="https://github.com/taktkei-ngh?tab=repositories"><picture>
+  <a href="https://github.com/taktkei-ngh/GEAR-RUNWAY"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img src="profile/cards/project-4-light.svg" alt="Project 4: your-project-four (sample data) - Replace with a short description of a real repository. Main language: CSS. Tags: ui, motion." width="49%">
+    <img src="profile/cards/project-4-light.svg" alt="Project 4: GEAR-RUNWAY - by keii Main language: HTML. Tags: html." width="49%">
   </picture></a>
 </div>
 
