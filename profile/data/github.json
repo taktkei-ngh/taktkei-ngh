@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "source": "unfetched",
+  "note": "Placeholder. Run `npm run fetch` with GITHUB_TOKEN set (or let the workflow do it) to replace this file with real GitHub data. Until then the renderer uses clearly-labelled Sample data."
+}

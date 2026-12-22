@@ -1,0 +1,116 @@
+{
+  "$comment": "The ONLY file you need to edit. Everything marked sample:true / confirmed:false is placeholder content and is rendered with a 'Sample data' label until you replace it.",
+
+  "identity": {
+    "username": "taktkei-ngh",
+    "displayName": "TAKTKEI",
+    "location": "Vietnam",
+    "role": "Developer building cinematic websites, creative digital experiences and interactive projects.",
+    "avatar": "profile/avatar.jpg",
+    "profileUrl": "https://github.com/taktkei-ngh"
+  },
+
+  "colors": {
+    "light": {
+      "bg": "#F3F7FC", "card": "#FFFFFF", "border": "#DCE7F5",
+      "text": "#10213B", "secondary": "#61748F", "accent": "#176BFF", "empty": "#E7EEF8",
+      "ramp": ["#D5E4FA", "#B5CFF6", "#8FB4F3", "#5F95F0", "#2F6FE6", "#1347B8", "#0A2A6B"]
+    },
+    "dark": {
+      "bg": "#070D1B", "card": "#101B30", "border": "#203452",
+      "text": "#F0F6FF", "secondary": "#91A6C5", "accent": "#3D8BFF", "empty": "#1B2A43",
+      "ramp": ["#16294A", "#1B3A6B", "#1F4F9C", "#2766CF", "#3D8BFF", "#8DBBFF", "#E3EEFF"]
+    },
+    "languages": {
+      "light": ["#176BFF", "#6B4EE6", "#0A9CC8", "#1AA67F", "#C98A12", "#D14B63", "#4C6A94"],
+      "dark":  ["#3D8BFF", "#8B78FF", "#33C4EE", "#4FE0B6", "#F2B84B", "#F0707D", "#A8C7FF"]
+    }
+  },
+
+  "animation": {
+    "enabled": true,
+    "cycleSeconds": 12
+  },
+
+  "portrait": {
+    "grid": 40,
+    "crop": { "left": 285, "top": 385, "size": 400 },
+    "localContrast": 1.5,
+    "detail": 1.6,
+    "shadowBias": 0.7,
+    "clipLow": 0.03,
+    "clipHigh": 0.03,
+    "equalize": 0.65,
+    "gammaDark": 0.85,
+    "gammaLight": 1.0,
+    "shadowLift": 0.3,
+    "vignette": { "cx": 0.5, "cy": 0.5, "rx": 0.5, "ry": 0.52, "core": 0.78, "edge": 1.12 }
+  },
+
+  "about": {
+    "$comment": "Newest first. Set real 'date' (YYYY-MM-DD) and 'message' values, then set sample:false on each entry. Dates are never invented: an empty date renders as 'date not set'.",
+    "author": "TAKTKEI",
+    "branch": "main",
+    "entries": [
+      { "kind": "current",   "message": "Building cinematic websites, creative digital experiences and interactive projects", "date": "", "sample": false },
+      { "kind": "learning",  "message": "Replace with what you are learning right now",   "date": "", "sample": true },
+      { "kind": "recent",    "message": "Replace with a recent piece of work",            "date": "", "sample": true },
+      { "kind": "milestone", "message": "Replace with your starting milestone",           "date": "", "sample": true }
+    ]
+  },
+
+  "stack": {
+    "$comment": "Up to 16. 'slug' is a simple-icons slug. Set confirmed:true once this list is really yours; until then the card shows a 'Sample data' label.",
+    "confirmed": false,
+    "items": [
+      { "name": "HTML5", "slug": "html5" },
+      { "name": "CSS3", "slug": "css3" },
+      { "name": "JavaScript", "slug": "javascript" },
+      { "name": "TypeScript", "slug": "typescript" },
+      { "name": "Node.js", "slug": "nodedotjs" },
+      { "name": "React", "slug": "react" },
+      { "name": "Vite", "slug": "vite" },
+      { "name": "Three.js", "slug": "threedotjs" },
+      { "name": "GSAP", "slug": "greensock" },
+      { "name": "Tailwind", "slug": "tailwindcss" },
+      { "name": "Figma", "slug": "figma" },
+      { "name": "Blender", "slug": "blender" },
+      { "name": "Git", "slug": "git" },
+      { "name": "GitHub", "slug": "github" },
+      { "name": "Vercel", "slug": "vercel" },
+      { "name": "VS Code", "slug": "visualstudiocode" }
+    ]
+  },
+
+  "stats": { "maxRows": 12, "decadesToFull": 5 },
+
+  "languages": { "includeForks": false, "maxLegend": 7 },
+
+  "projects": {
+    "$comment": "'repos' = repository names to feature (in order). Empty = pinned repos first, then most-starred public non-fork repos. Placeholders are used only to fill missing slots and are labelled 'Sample data'.",
+    "repos": [],
+    "max": 4,
+    "excludeRepos": ["taktkei-ngh"],
+    "placeholders": [
+      { "name": "your-project-one",   "description": "Replace with a short description of a real repository.", "language": "TypeScript", "tags": ["web", "interactive"] },
+      { "name": "your-project-two",   "description": "Replace with a short description of a real repository.", "language": "JavaScript", "tags": ["creative", "animation"] },
+      { "name": "your-project-three", "description": "Replace with a short description of a real repository.", "language": "HTML",       "tags": ["frontend", "design"] },
+      { "name": "your-project-four",  "description": "Replace with a short description of a real repository.", "language": "CSS",        "tags": ["ui", "motion"] }
+    ]
+  },
+
+  "social": {
+    "$comment": "Only links you fill in are shown. Leave a value empty to hide that card.",
+    "github": "https://github.com/taktkei-ngh",
+    "instagram": "",
+    "linkedin": "",
+    "email": ""
+  },
+
+  "sample": {
+    "$comment": "Anchor date for deterministic sample data (only used when no fetched GitHub data exists).",
+    "anchorDate": "2026-12-21"
+  },
+
+  "readme": { "output": "README.md" }
+}
