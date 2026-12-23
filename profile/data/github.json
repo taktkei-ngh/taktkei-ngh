@@ -6,11 +6,11 @@
     "followers": 0
   },
   "totals": {
-    "commits": 26,
+    "commits": 29,
     "pullRequests": 2,
     "issues": 1,
     "stars": 3,
-    "repositories": 8,
+    "repositories": 9,
     "followers": 0
   },
   "languages": [
@@ -20,11 +20,11 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 1557937
+      "bytes": 1581088
     },
     {
       "name": "CSS",
-      "bytes": 184443
+      "bytes": 190588
     },
     {
       "name": "Python",
@@ -45,7 +45,7 @@
   ],
   "calendar": {
     "from": "2026-01-01",
-    "to": "2026-12-22",
+    "to": "2026-12-23",
     "days": {
       "2026-10-18": 11,
       "2026-10-19": 4,
@@ -55,20 +55,21 @@
       "2026-12-09": 3,
       "2026-12-10": 3,
       "2026-12-21": 10,
-      "2026-12-22": 2
+      "2026-12-22": 4,
+      "2026-12-23": 2
     }
   },
   "repositories": [
     {
-      "name": "taktkei-ngh",
+      "name": "v2port",
       "description": null,
-      "url": "https://github.com/taktkei-ngh/taktkei-ngh",
-      "language": "JavaScript",
+      "url": "https://github.com/taktkei-ngh/v2port",
+      "language": null,
       "topics": [],
       "stars": 0,
       "isFork": false,
       "isArchived": false,
-      "pushedAt": "2026-12-22T06:04:29Z",
+      "pushedAt": "2026-12-23T07:07:34Z",
       "pinned": false
     },
     {
@@ -80,7 +81,19 @@
       "stars": 0,
       "isFork": false,
       "isArchived": false,
-      "pushedAt": "2026-12-19T10:50:01Z",
+      "pushedAt": "2026-12-22T07:01:56Z",
+      "pinned": false
+    },
+    {
+      "name": "taktkei-ngh",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/taktkei-ngh",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-12-22T06:05:16Z",
       "pinned": false
     },
     {
@@ -156,5 +169,5 @@
       "pinned": false
     }
   ],
-  "fetchedAt": "2026-12-22T06:05:13.500Z"
+  "fetchedAt": "2026-12-23T10:20:21.607Z"
 }

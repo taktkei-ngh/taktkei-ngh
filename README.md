@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="GitHub statistics: 26 commits, 2 prs, 1 issues, 3 stars, 8 repos. Towers use a logarithmic scale." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="GitHub statistics: 29 commits, 2 prs, 1 issues, 3 stars, 9 repos. Towers use a logarithmic scale." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 38 contributions, current streak 2 days (2026-12-21 to 2026-12-22), longest streak 3 days (2026-10-18 to 2026-10-20)." width="100%">
+    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 42 contributions, current streak 3 days (2026-12-21 to 2026-12-23), longest streak 3 days (2026-10-18 to 2026-10-20)." width="100%">
   </picture>
 </div>
 
@@ -49,7 +49,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
-    <img src="profile/cards/projects-heading-light.svg" alt="Projects section heading. Featured: por-kei, Bye-Ariana, taktkei.ngh, GEAR-RUNWAY." width="100%">
+    <img src="profile/cards/projects-heading-light.svg" alt="Projects section heading. Featured: por-kei, Bye-Ariana, taktkei.ngh, v2port." width="100%">
   </picture>
 </div>
 
@@ -72,10 +72,10 @@
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
     <img src="profile/cards/project-3-light.svg" alt="Project 3: taktkei.ngh - No description provided." width="49%">
   </picture></a>
-  <a href="https://github.com/taktkei-ngh/GEAR-RUNWAY"><picture>
+  <a href="https://github.com/taktkei-ngh/v2port"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img src="profile/cards/project-4-light.svg" alt="Project 4: GEAR-RUNWAY - by keii Main language: HTML. Tags: html." width="49%">
+    <img src="profile/cards/project-4-light.svg" alt="Project 4: v2port - No description provided." width="49%">
   </picture></a>
 </div>
 
