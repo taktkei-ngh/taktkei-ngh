@@ -45,7 +45,7 @@
   ],
   "calendar": {
     "from": "2026-01-01",
-    "to": "2026-12-23",
+    "to": "2026-12-24",
     "days": {
       "2026-10-18": 11,
       "2026-10-19": 4,
@@ -60,6 +60,18 @@
     }
   },
   "repositories": [
+    {
+      "name": "taktkei-ngh",
+      "description": null,
+      "url": "https://github.com/taktkei-ngh/taktkei-ngh",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "isFork": false,
+      "isArchived": false,
+      "pushedAt": "2026-12-23T10:20:23Z",
+      "pinned": false
+    },
     {
       "name": "v2port",
       "description": null,
@@ -82,18 +94,6 @@
       "isFork": false,
       "isArchived": false,
       "pushedAt": "2026-12-22T07:01:56Z",
-      "pinned": false
-    },
-    {
-      "name": "taktkei-ngh",
-      "description": null,
-      "url": "https://github.com/taktkei-ngh/taktkei-ngh",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "isFork": false,
-      "isArchived": false,
-      "pushedAt": "2026-12-22T06:05:16Z",
       "pinned": false
     },
     {
@@ -169,5 +169,5 @@
       "pinned": false
     }
   ],
-  "fetchedAt": "2026-12-23T10:20:21.607Z"
+  "fetchedAt": "2026-12-24T10:35:52.884Z"
 }
