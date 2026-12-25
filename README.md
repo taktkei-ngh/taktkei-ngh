@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 42 contributions, current streak 3 days (2026-12-21 to 2026-12-23), longest streak 3 days (2026-10-18 to 2026-10-20)." width="100%">
+    <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 42 contributions, current streak 0 days, longest streak 3 days (2026-10-18 to 2026-10-20)." width="100%">
   </picture>
 </div>
 
